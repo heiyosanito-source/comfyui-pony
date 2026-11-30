@@ -1,4 +1,4 @@
-FROM runpod/worker-comfyui:5.11.0-base
+FROM runpod/worker-comfyui:5.10.0-base
 
 # Chroma1-HD (uncensored FLUX.1-schnell based, Apache 2.0) FP8 scaled + T5-XXL FP8 + FLUX VAE
 # Baked into the image - no Network Volume needed
